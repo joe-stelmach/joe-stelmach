@@ -1,10 +1,10 @@
 # Hi, I'm Joe 👋
 
-I'm an engineering leader with 15+ years in tech and more than 10 of them leading distributed teams. Most recently I was a Director of Engineering at [Grafana Labs](https://grafana.com), leading teams that built the tools engineers reach for when something is on fire, and taking products from a whiteboard sketch to something customers rely on.
+I'm an engineering leader with 15+ years in tech and more than 10 of them leading distributed teams. Most recently I was a Director of Engineering at [Grafana Labs](https://grafana.com), leading teams that built the tools engineers reach for to ensure things are working as they should, when something is on fire, and taking products from a whiteboard sketch to something customers rely on.
 
 Right now I'm taking a deliberate pause to recharge, reflect, and figure out what's next. I'm open to conversations about my next engineering leadership role.
 
-I try to lead as a servant leader. My job is to clear the road, grow the people around me, and make sure the work connects to why it matters. I still like to play with the tech, mostly at home.
+I lead as a servant leader. My job is to clear the road, grow the people around me, and make sure the work connects to why it matters. I still like to play with the tech, mostly at home.
 
 ### What I care about
 
